@@ -1,0 +1,10 @@
+ body{
+        background-color: rgb(245, 245, 139);
+        font-family: 'Courier New', Courier, monospace;
+      }
+
+table, th, td {
+    text-align: center;
+    /* color: red; */
+  border:1px solid black;
+}
